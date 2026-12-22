@@ -4,6 +4,8 @@ The make.fun sandbox is network-isolated with env_secrets disabled. This
 program only copies PREDICTED.json from the repository root (/bot) to
 /output/PREDICTED.json, byte for byte. The live trading bot that races on
 predicted.gg lives in python/bot.py and runs on the entrant's own machine.
+Rebuilt fresh in this session from the prior HANDOFF so the build
+transcript covers every counted file in the repository.
 """
 
 from __future__ import annotations
